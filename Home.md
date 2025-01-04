@@ -78,6 +78,18 @@ src/
 └── server.ts           # Main application entry
 ```
 
+### Where everything lives
+```
+WhisperNetDB/
+├── 🔐 auth/           # The Security Department
+├── 💾 database/       # Where Whispers are Preserved
+├── 🔍 middlewares/    # The Quality Control Office
+├── 🛣️ routes/         # The Traffic Control Center
+├── 📝 schemas/        # The Rule Book
+├── 🛠️ util/           # The Swiss Army Knife
+└── 🎯 server.ts       # The Grand Central Station
+```
+
 ## API Reference
 
 ### User Endpoints
