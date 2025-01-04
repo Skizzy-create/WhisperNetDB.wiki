@@ -1,4 +1,5 @@
 # WhisperNetDB Wiki
+![Test Status](https://github.com/skizzy-create/WhisperNetDB/actions/workflows/test.yml/badge.svg)
 
 Welcome to the WhisperNetDB wiki! This documentation will help you understand, set up, and use WhisperNetDB effectively.
 
